@@ -1,0 +1,12 @@
+NO ./textures/snow.xpm
+SO ./textures/ocean.xpm
+WE ./textures/forest.xpm
+EA ./textures/sand.xpm
+
+F 100,100,100
+C 200,200,255
+
+111111111
+100000001
+100X00001
+111111111
